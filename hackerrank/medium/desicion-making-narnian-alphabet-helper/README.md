@@ -1,0 +1,112 @@
+# Decision Making - Narnian Alphabet Helper
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
+
+## Problem
+
+In Narnia, Jeni is trying to help the young children learn the English alphabet while she is away. Since many of the Narnian children are new to English, Jeni wants a program that will help them identify whether a given character is a vowel, consonant, or not an English alphabet letter at all. This program will help children practice on their own and gain confidence in recognizing vowels and consonants.
+
+Write a program that takes a single character as input and determines if it is a:
+
+- Vowel (letters 'a', 'e', 'i', 'o', 'u' in both uppercase and lowercase),
+- Consonant (any other English alphabet letter), or
+- Not an alphabet (if the character is not an English letter).
+
+ **Input Format** 
+
+A single character (either lowercase or uppercase, or any other symbol).
+
+ **Constraints** 
+
+NA
+
+ **Output Format** 
+
+Print one of the following outputs based on the character input:
+
+- "Vowel" if the character is a vowel.
+- "Consonant" if the character is a consonant.
+- "Not an alphabet" if the character is not a valid English alphabet letter.
+
+ **Sample Input 0** 
+
+```
+e
+
+```
+
+ **Sample Output 0** 
+
+```
+Vowel
+
+```
+
+ **Explanation 0** 
+
+The input character e is a vowel, so the output is "Vowel".
+
+ **Sample Input 1** 
+
+```
+Z
+
+```
+
+ **Sample Output 1** 
+
+```
+Consonant
+
+```
+
+ **Explanation 1** 
+
+The input character Z is a consonant, so the output is "Consonant".
+
+## Solution
+
+**Language:** Java  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-11-30T15:43:53.816Z  
+
+```java
+import java.io.*;
+import java.util.*;
+import java.text.*;
+import java.math.*;
+import java.util.regex.*;
+
+public class Solution {
+
+    public static void main(String[] args) {
+        Scanner sc =new Scanner(System.in);
+        char d=sc.next().charAt(0);
+        char c=Character.toLowerCase(d);
+        if(c=='a' || c=='e' || c=='i' || c=='o' || c=='u')
+        {
+            System.out.println("Vowel");
+        }
+        else
+        {
+            int a=(int)c;
+            if((a>=65 && a<=90) || (a>=97 && a<=122))
+            {
+                System.out.println("Consonant");
+            }
+            else
+            {
+                System.out.println("Not an alphabet");
+            }
+        }
+        
+        
+    }
+}
+
+```
+
+---
+
+[View on HackerRank](https://www.hackerrank.com/challenges/desicion-making-narnian-alphabet-helper/problem)
