@@ -64,7 +64,7 @@ Regular Product
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T17:47:49.962Z  
+**Submitted:** 2026-12-03T17:47:48.109Z  
 
 ```java
 import java.io.*;
