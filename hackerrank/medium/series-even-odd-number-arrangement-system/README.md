@@ -65,7 +65,7 @@ A single line containing N terms of the series, separated by spaces.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T05:31:28.382Z  
+**Submitted:** 2026-12-05T05:31:31.543Z  
 
 ```java
 import java.io.*;
