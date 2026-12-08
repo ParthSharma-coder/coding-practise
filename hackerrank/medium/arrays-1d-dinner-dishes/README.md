@@ -62,7 +62,7 @@ Here, A = (50,50,50). The pair with maximum sum would be 50 and 50, since they a
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-08T10:17:10.102Z  
+**Submitted:** 2026-12-08T10:27:26.336Z  
 
 ```java
 import java.io.*;
@@ -101,9 +101,9 @@ public class Solution {
                 break;
             }
         }
-        if(arr.length<1)
+        if(n<2)
         {
-            System.out.println(arr[0]);
+            System.out.println(0);
         }
         else
         {
