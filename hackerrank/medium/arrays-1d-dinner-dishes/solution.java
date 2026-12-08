@@ -34,9 +34,9 @@ public class Solution {
                 break;
             }
         }
-        if(arr.length<1)
+        if(n<2)
         {
-            System.out.println(arr[0]);
+            System.out.println(0);
         }
         else
         {
