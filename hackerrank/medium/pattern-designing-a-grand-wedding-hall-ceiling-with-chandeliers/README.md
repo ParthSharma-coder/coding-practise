@@ -67,7 +67,7 @@ Print the full pyramid pattern using asterisks (*), with each row aligned symmet
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T05:42:29.052Z  
+**Submitted:** 2026-12-11T17:15:12.091Z  
 
 ```java
 import java.io.*;
