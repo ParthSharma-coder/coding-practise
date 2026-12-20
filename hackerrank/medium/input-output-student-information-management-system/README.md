@@ -71,14 +71,12 @@ Grade: A
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-25T13:24:29.395Z  
+**Submitted:** 2026-12-20T13:06:16.443Z  
 
 ```java
-import java.io.*;
+
 import java.util.*;
-import java.text.*;
-import java.math.*;
-import java.util.regex.*;
+
 
 public class Solution {
 
