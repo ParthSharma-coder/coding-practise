@@ -74,7 +74,7 @@ Wankhede Stadium
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-20T16:00:59.108Z  
+**Submitted:** 2026-12-20T16:02:39.942Z  
 
 ```java
 import java.io.*;
@@ -84,10 +84,10 @@ import java.util.*;
 class Venue
 {
     String name,city;
-    Venue(String name,String city)
+    Venue(String n,String c)
     {
-        this.name=name;
-        this.city=city;
+        name=n;
+        city=c;
     }
     void displayDetails()
     {
