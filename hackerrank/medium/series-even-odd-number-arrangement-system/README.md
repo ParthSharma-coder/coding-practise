@@ -65,7 +65,7 @@ A single line containing N terms of the series, separated by spaces.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-06T06:14:08.291Z  
+**Submitted:** 2026-12-20T14:07:52.649Z  
 
 ```java
 import java.io.*;
@@ -78,7 +78,7 @@ public class Solution {
 
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        if (sc.hasNextInt()) {
+      
             int n = sc.nextInt();
             for (int i = 1; i <= n; i++) {
                 if (i % 2 != 0) {
@@ -89,7 +89,7 @@ public class Solution {
                 if (i < n) System.out.print(" ");
             }
             System.out.println();
-        }
+        
 
     }
 }
