@@ -67,7 +67,7 @@ The year 2023 is not divisible by 4, so it is not a leap year.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T13:12:15.249Z  
+**Submitted:** 2026-12-20T13:24:06.964Z  
 
 ```java
 import java.io.*;
@@ -81,28 +81,15 @@ public class Solution {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
         int n=sc.nextInt();
-        if(n%4==0)
+        if((n%4==0 && n%100!=0)||n%400==0)
+        {  
+            System.out.println("Schedule Event");
+        }    
+        else
         {
-            if(n%100==0)
-            {
-                if(n%400==0)
-                {
-                     System.out.println("Schedule Event");
-                }    
-                else
-                {
-                    System.out.println("No Event This Year");
-                }
-            }
-               
-            else
-            {
-                System.out.println("Schedule Event");
-            }
-        }
-        else{
             System.out.println("No Event This Year");
         }
+          
     }
 }
 
