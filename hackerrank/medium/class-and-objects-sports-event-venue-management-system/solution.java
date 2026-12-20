@@ -5,10 +5,10 @@ import java.util.*;
 class Venue
 {
     String name,city;
-    Venue(String name,String city)
+    Venue(String n,String c)
     {
-        this.name=name;
-        this.city=city;
+        name=n;
+        city=c;
     }
     void displayDetails()
     {
