@@ -54,14 +54,11 @@ avarogramming 13
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T16:59:41.187Z  
+**Submitted:** 2026-12-21T05:05:26.379Z  
 
 ```java
 import java.io.*;
 import java.util.*;
-import java.text.*;
-import java.math.*;
-import java.util.regex.*;
 
 public class Solution {
 
